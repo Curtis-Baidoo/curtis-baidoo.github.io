@@ -1,224 +1,327 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projects-Curtis Baidoo</title>
-    <link rel="icon" href="img/images.png">
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects — Curtis Baidoo</title>
+  <link rel="icon" href="img/images.png">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
 </head>
 <body>
-        
-  <header>
-    <div class="cv-image">
-        <img src="img/profiile.png" alt="Profile Image">
-    </div>
-    <div class="profile-details">
-        <h1>CURTIS EKOW BAIDOO</h1>
-        <p><i class="fas fa-map-marker-alt" style="color:red;"></i>  WS-109-123, TAKORADI, GHANA</p>
-        <p><i class="fas fa-envelope" style="color:#ddf447;"></i>  JNRCURTIS75@GMAIL.COM</p>
-        <p><i class="fas fa-phone" style="color:green;"></i> +233 508 419174</p>
-    </div>
+
+<header>
+  <div class="cv-image">
+    <img src="img/profiile.png" alt="Profile Image">
+  </div>
+  <div class="profile-details">
+    <h1>Curtis Ekow Baidoo</h1>
+    <p><i class="fas fa-map-marker-alt" style="color:var(--red);"></i> Takoradi, Ghana</p>
+    <p><i class="fas fa-envelope" style="color:var(--accent);"></i> jnrcurtis75@gmail.com</p>
+    <p><i class="fas fa-phone" style="color:var(--accent2);"></i> +233 508 419 174</p>
+  </div>
 </header>
 
-    
-    <nav>
-        <ul class="nav-links">
-            <li><a href="index.html#bio">About Me</a></li>
-            <li><a href="index.html#skills">Skills</a></li>
-            <li><a href="index.html#education">Education</a></li>
-            <li><a href="index.html#publication">Publications</a></li>
-            <li><a href="projects.html">Projects</a></li>
-            <li><a href="https://drive.google.com/file/d/1y0lvF4m6btrSgC3MsdqANEj7bGKaWnl4/view?usp=sharing">CV</a></li>
-        </ul>
-    </nav> 
-  
+<nav>
+  <ul class="nav-links">
+    <li><a href="index.html#bio">About Me</a></li>
+    <li><a href="index.html#skills">Skills</a></li>
+    <li><a href="index.html#education">Education</a></li>
+    <li><a href="publication.html">Publications</a></li>
+    <li><a href="projects.html" class="active">Projects</a></li>
+    <li><a href="https://drive.google.com/file/d/1y0lvF4m6btrSgC3MsdqANEj7bGKaWnl4/view?usp=sharing" target="_blank">CV</a></li>
+  </ul>
+</nav>
 
-  
-  <!-- Projects Grid -->
-  <section id="projects">
-    <h2>Research & Technical Projects</h2>
-  
-    <div class="projects-grid">
-      <div class="project-card">
-        <h3>Explainable AI for Micro Gas Turbine Electrical Energy Forecasting</h3>
-      
-        <p>
-          Developed an interpretable ensemble learning framework for forecasting electrical power 
-          output in micro gas turbines. The model integrates XGBoost with SHAP-based explainability 
-          to enhance transparency, trust, and operational insight in distributed energy systems.
-        </p>
-      
-        <p><strong>Date:</strong> 2026</p>
-      
-        <p><strong>Objective:</strong> Accurately forecast turbine electrical power output while providing transparent model interpretability.</p>
-      
-        <p><strong>Method:</strong> Machine learning with SHAP (SHapley Additive exPlanations) for feature attribution and model interpretability.</p>
-      
-        <p><strong>Tools:</strong> Python, XGBoost, SHAP, Scikit-learn.</p>
-      
-        <p><strong>Output:</strong> High-accuracy power forecasting model with feature importance analysis and local/global explainability insights.</p>
-      
-        <div class="project-footer">
-          <a href="https://archive.ics.uci.edu/dataset/994/micro+gas+turbine+electrical+energy+prediction" target="_blank" class="project-link">Dataset</a>
-          <a href="https://colab.research.google.com/drive/14nFAsO-eKXPVVnqiWFfR2mNkWR19bQ-K?usp=sharing"
-             target="_blank" class="btn">View Code</a>
-        </div>
+<div class="page-intro">
+  <h2>Research &amp; Technical Projects</h2>
+  <div class="divider"></div>
+  <p>A collection of applied ML and deep learning work spanning intelligent energy systems and medical imaging, developed as part of my research preparation for graduate study.</p>
+</div>
+
+<p class="projects-section-label">Intelligent Energy Systems</p>
+
+<div class="projects-grid">
+
+  <!-- 1. PPO/DDPG -->
+  <div class="project-card">
+    <div class="card-header">
+      <div class="card-meta">
+        <span class="card-type type-energy">Reinforcement Learning</span>
+        <span class="card-date">April 2026</span>
       </div>
-      
-  
-      <!-- 1. Breast Ultrasound Tumor Segmentation -->
-      <div class="project-card">
-        <h3>Breast Ultrasound Tumor Segmentation</h3>
-  
-        <p>
-          Automated segmentation of tumor regions in breast ultrasound images using deep
-          convolutional neural networks for medical image analysis.
-        </p>
-        <p><strong>Date:</strong> 2025</p>
-        <p><strong>Objective:</strong> Delineate tumor boundaries in breast ultrasound scans.</p>
-        <p><strong>Method:</strong> U-Net convolutional neural network.</p>
-        <p><strong>Tools:</strong> TensorFlow, Keras.</p>
-        <p><strong>Output:</strong> Pixel-wise segmentation masks.</p>
-  
-        <div class="project-footer">
-          <a href="https://www.kaggle.com/datasets/aryashah2k/breast-ultrasound-images-dataset" target="_blank" class="project-link">Dataset</a>
-          <a href="https://colab.research.google.com/drive/1tzXLlW61kQ5RxodstI7-a4yrWiqAg5KL"
-             target="_blank" class="btn">View Code</a>
-        </div>
-      </div>
-  
-      <!-- 2. Fetal Ultrasound Classification -->
-      <div class="project-card">
-        <h3>Fetal Ultrasound Image Classification</h3>
-  
-        <p>
-          Deep learning-based classification of fetal ultrasound images using residual
-          neural networks to support prenatal imaging analysis.
-        </p>
-        <p><strong>Date:</strong> 2025</p>
-        <p><strong>Objective:</strong> Classify fetal ultrasound images into predefined categories.</p>
-        <p><strong>Method:</strong> ResNet-based CNN.</p>
-        <p><strong>Tools:</strong> TensorFlow, Keras.</p>
-        <p><strong>Output:</strong> Multi-class image classification.</p>
-  
-        <div class="project-footer">
-          <a href="https://www.kaggle.com/datasets/aryashah2k/breast-ultrasound-images-dataset" target="_blank" class="project-link">Dataset</a>
-          <a href="https://colab.research.google.com/drive/1n8U7vhItOCHgIEOU8PTfWQ40H-m0XjFm"
-             target="_blank" class="btn">View Code</a>
-        </div>
-      </div>
-  
-      <!-- 3. Micro Gas Turbine Prediction -->
-      <div class="project-card">
-        <h3>Micro Gas Turbine Electrical Energy Prediction (Hybrid Deep Learning)</h3>
-  
-        <p>
-          Electrical energy prediction in micro gas turbine systems using a hybrid deep
-          learning architecture for time-series regression.
-        </p>
-        <p><strong>Date:</strong> 2025</p>
-        <p><strong>Objective:</strong> Predict continuous electrical power output from sensor data.</p>
-        <p><strong>Method:</strong> CNN–LSTM hybrid model.</p>
-        <p><strong>Tools:</strong> TensorFlow, Keras, Python.</p>
-        
-  
-        <div class="project-footer">
-          <a href="https://archive.ics.uci.edu/dataset/994/micro+gas+turbine+electrical+energy+prediction" target="_blank" class="project-link">Dataset</a>
-          <a href="https://colab.research.google.com/drive/1WMiiS9i4eaUCoeAoBTEnVGdyZQncFCOL"
-             target="_blank" class="btn">View Code</a>
-        </div>
-      </div>
-  
-      <!-- 4. Energy Storage Optimization -->
-      <div class="project-card">
-        <h3>AI Optimization of Hybrid Energy Storage Systems</h3>
-  
-        <p>
-          Reinforcement learning-based optimization of energy dispatch strategies in
-          hybrid renewable energy microgrids.
-        </p>
-        <p><strong>Date:</strong> 2025</p>
-        <p><strong>Objective:</strong> Optimize energy management decisions.</p>
-        <p><strong>Method:</strong> Deep Q-Learning (DQN).</p>
-        <p><strong>Tools:</strong> PyTorch.</p>
-        <p><strong>Output:</strong> Learned control policy.</p>
-  
-        <div class="project-footer">
-          <a href="https://drive.google.com/file/d/1tX34dGNEouHSfTI1tdg4ZpyJTK5nZ8-k/view?usp=sharing" target="_blank" class="project-link">Dataset</a>
-          <a href="https://github.com/Tito-Curtis/Reinforcement-Learning/"
-             target="_blank" class="btn">View Code</a>
-        </div>
-      </div>
-  
-      <!-- 5. Customer Churn -->
-      <div class="project-card">
-        <h3>Customer Churn Prediction</h3>
-  
-        <p>
-          Machine learning analysis of customer behavior to predict churn and support
-          data-driven decision-making.
-        </p>
-        <p><strong>Date:</strong> 2024</p>
-        <p><strong>Objective:</strong> Predict customer churn.</p>
-        <p><strong>Method:</strong> Random Forest classifier.</p>
-        <p><strong>Tools:</strong> Scikit-learn, Python.</p>
-        <p><strong>Output:</strong> Binary churn prediction.</p>
-  
-        <div class="project-footer">
-          <a href="https://www.kaggle.com/code/bhartiprasad17/customer-churn-prediction" target="_blank" class="project-link">Dataset</a>
-          <a href="https://github.com/Tito-Curtis/ML"
-             target="_blank" class="btn">View Code</a>
-        </div>
-      </div>
-  
-      <!-- 6. Dog vs Cat -->
-      <div class="project-card">
-        <h3>Dog vs Cat Image Classification</h3>
-  
-        <p>
-          Introductory convolutional neural network model for binary image classification.
-        </p>
-        <p><strong>Date:</strong> 2024</p>
-        <p><strong>Objective:</strong> Classify images as dog or cat.</p>
-        <p><strong>Method:</strong> CNN.</p>
-        <p><strong>Tools:</strong> TensorFlow, Keras.</p>
-        <p><strong>Output:</strong> Binary classification.</p>
-  
-        <div class="project-footer">
-          <a href="https://www.kaggle.com/datasets/bhavikjikadara/dog-and-cat-classification-dataset" target="_blank" class="project-link">Dataset</a>
-          <a href="https://github.com/Tito-Curtis/Machine-Learning/blob/main/Neural%20Network/Cat_dog_classifier/cat_dog_classifier.ipynb"
-             target="_blank" class="btn">View Code</a>
-        </div>
-      </div>
-  
+      <h3>RL-Based Control of Micro Gas Turbines (PPO &amp; DDPG)</h3>
     </div>
-  </section>
-  
-  
-  
+    <div class="card-body">
+      <p class="card-summary">Trained PPO and DDPG agents to autonomously regulate control voltage in a micro gas turbine, maximising electrical power output while penalising instability, aggressive actuation, and operating boundary violations.</p>
+      <div class="tags">
+        <span class="tag">Python</span>
+        <span class="tag">Stable Baselines3</span>
+        <span class="tag">Gymnasium</span>
+        <span class="tag">Pandas</span>
+        <span class="tag">Matplotlib</span>
+      </div>
+      <button class="expand-btn" onclick="toggle(this)">Read more <i class="fas fa-chevron-down"></i></button>
+      <div class="card-details">
+        <div class="detail-block">
+          <div class="detail-row">
+            <span class="detail-label">Objective</span>
+            <span class="detail-value">Learn a voltage control policy that maximises turbine electrical power output while penalising instability, aggressive actuation, and boundary violations across unseen operating conditions.</span>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label">Method</span>
+            <span class="detail-value">Custom Gymnasium environment built on real turbine time-series data (6 training, 2 test experiments). PPO and DDPG agents trained for 150,000 timesteps. A four-component reward function encoded power maximisation, action smoothness, stability, and boundary adherence. Evaluated against a PID baseline and constant-action policy.</span>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label">Output</span>
+            <span class="detail-value">Both RL agents outperformed the PID baseline on mean power output and cumulative reward. Reward decomposition across power, stability, actuation, and boundary components revealed distinct behavioural tradeoffs between PPO's conservative updates and DDPG's off-policy efficiency.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-footer">
+      <a href="https://archive.ics.uci.edu/dataset/994/micro+gas+turbine+electrical+energy+prediction" target="_blank" class="btn-link btn-secondary">Dataset</a>
+      <a href="https://github.com/Tito-Curtis/Reinforcement-Learning/" target="_blank" class="btn-link btn-primary">View Code</a>
+    </div>
+  </div>
 
-    <footer>
-        <p>Connect with me:</p>
-        <ul class="social-links">
-            <li>
-                <a href="https://github.com/Tito-Curtis" target="_blank">
-                    <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/github.svg" alt="GitHub" width="30" height="30" style="filter: invert(1);">
-                </a>
-            </li>
-            <li>
-                <a href="https://www.linkedin.com/in/curtis-baidoo/" target="_blank">
-                    <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/linkedin.svg" alt="LinkedIn" width="30" height="30" style="filter: invert(1);">
-                </a>
-            </li>
-        </ul>
-        <p>&copy; 2026 CURTIS EKOW BAIDOO. All rights reserved.</p>
-    </footer>
-    
-    
-   
+  <!-- 2. XAI -->
+  <div class="project-card">
+    <div class="card-header">
+      <div class="card-meta">
+        <span class="card-type type-energy">Explainable AI</span>
+        <span class="card-date">2026</span>
+      </div>
+      <h3>Explainable AI for Micro Gas Turbine Power Forecasting</h3>
+    </div>
+    <div class="card-body">
+      <p class="card-summary">Built an interpretable XGBoost framework for forecasting turbine electrical power output, augmented with SHAP-based explainability to make model decisions transparent and auditable for energy system operators.</p>
+      <div class="tags">
+        <span class="tag">Python</span>
+        <span class="tag">XGBoost</span>
+        <span class="tag">SHAP</span>
+        <span class="tag">Scikit-learn</span>
+      </div>
+      <button class="expand-btn" onclick="toggle(this)">Read more <i class="fas fa-chevron-down"></i></button>
+      <div class="card-details">
+        <div class="detail-block">
+          <div class="detail-row">
+            <span class="detail-label">Objective</span>
+            <span class="detail-value">Forecast continuous turbine electrical power output from sensor data while providing both local and global model interpretability, enabling operational transparency beyond black-box prediction.</span>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label">Method</span>
+            <span class="detail-value">XGBoost regressor trained on engineered features including lag variables, rate-of-change signals, and rolling statistics to capture system inertia and dynamic response. SHAP applied for global feature attribution and local per-prediction explanations via summary and waterfall plots.</span>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label">Output</span>
+            <span class="detail-value">High-accuracy power forecasting model evaluated on MAE, RMSE, and R². SHAP analysis identified input voltage and lagged power as dominant predictors, with rolling statistics capturing temporal inertia effects.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-footer">
+      <a href="https://archive.ics.uci.edu/dataset/994/micro+gas+turbine+electrical+energy+prediction" target="_blank" class="btn-link btn-secondary">Dataset</a>
+      <a href="https://colab.research.google.com/drive/14nFAsO-eKXPVVnqiWFfR2mNkWR19bQ-K?usp=sharing" target="_blank" class="btn-link btn-primary">View Code</a>
+    </div>
+  </div>
+
+  <!-- 3. CNN-LSTM -->
+  <div class="project-card">
+    <div class="card-header">
+      <div class="card-meta">
+        <span class="card-type type-energy">Hybrid Deep Learning</span>
+        <span class="card-date">2025</span>
+      </div>
+      <h3>Micro Gas Turbine Power Prediction via CNN–LSTM</h3>
+    </div>
+    <div class="card-body">
+      <p class="card-summary">Designed a hybrid CNN–LSTM architecture for time-series regression of turbine electrical power output, combining local pattern extraction with sequential temporal modelling on real sensor data.</p>
+      <div class="tags">
+        <span class="tag">Python</span>
+        <span class="tag">TensorFlow</span>
+        <span class="tag">Keras</span>
+      </div>
+      <button class="expand-btn" onclick="toggle(this)">Read more <i class="fas fa-chevron-down"></i></button>
+      <div class="card-details">
+        <div class="detail-block">
+          <div class="detail-row">
+            <span class="detail-label">Objective</span>
+            <span class="detail-value">Predict continuous electrical power output from multi-experiment turbine sensor sequences, capturing both short-range local patterns and longer temporal dependencies in the voltage-to-power relationship.</span>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label">Method</span>
+            <span class="detail-value">Sliding window sequences (length 64) fed into a two-layer Conv1D stack (64 filters, kernel size 3) for local feature extraction, followed by MaxPooling and a 64-unit LSTM for temporal modelling, ending in a dense regression head. Trained with MSE loss on multi-experiment turbine data.</span>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label">Output</span>
+            <span class="detail-value">Hybrid CNN–LSTM model evaluated on MAE, RMSE, and R² against a Random Forest baseline, demonstrating the advantage of combining spatial and temporal inductive biases for turbine time-series regression.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-footer">
+      <a href="https://archive.ics.uci.edu/dataset/994/micro+gas+turbine+electrical+energy+prediction" target="_blank" class="btn-link btn-secondary">Dataset</a>
+      <a href="https://colab.research.google.com/drive/1WMiiS9i4eaUCoeAoBTEnVGdyZQncFCOL" target="_blank" class="btn-link btn-primary">View Code</a>
+    </div>
+  </div>
+
+  <!-- 4. HESS DQN -->
+  <div class="project-card">
+    <div class="card-header">
+      <div class="card-meta">
+        <span class="card-type type-energy">Reinforcement Learning</span>
+        <span class="card-date">2025</span>
+      </div>
+      <h3>AI Optimisation of Hybrid Energy Storage Systems (DQN)</h3>
+    </div>
+    <div class="card-body">
+      <p class="card-summary">Developed a Deep Q-Network agent for real-time energy dispatch in a hybrid battery–supercapacitor microgrid, learning to minimise grid imports and operational costs under dynamic renewable generation and pricing signals.</p>
+      <div class="tags">
+        <span class="tag">Python</span>
+        <span class="tag">PyTorch</span>
+        <span class="tag">Gymnasium</span>
+      </div>
+      <button class="expand-btn" onclick="toggle(this)">Read more <i class="fas fa-chevron-down"></i></button>
+      <div class="card-details">
+        <div class="detail-block">
+          <div class="detail-row">
+            <span class="detail-label">Objective</span>
+            <span class="detail-value">Learn an optimal dispatch policy managing battery and supercapacitor interactions to minimise grid dependency and degradation cost while respecting SOC constraints under time-varying electricity prices and renewable generation.</span>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label">Method</span>
+            <span class="detail-value">Custom Gymnasium environment modelling HESS microgrid dynamics with battery SOC bounds (10–90%) and supercapacitor bounds (5–95%). DQN agent with experience replay trained over 50 episodes. Reward function penalised energy cost, throughput degradation, and SOC violations. Benchmarked against a rule-based controller.</span>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label">Output</span>
+            <span class="detail-value">DQN policy evaluated on cumulative reward, grid import levels, SOC trajectories, and agent actions across full evaluation episodes, with comparative plots against the rule-based baseline across load, renewable, and pricing profiles.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-footer">
+      <a href="https://drive.google.com/file/d/1tX34dGNEouHSfTI1tdg4ZpyJTK5nZ8-k/view?usp=sharing" target="_blank" class="btn-link btn-secondary">Dataset</a>
+      <a href="https://github.com/Tito-Curtis/Reinforcement-Learning/blob/main/notebook/deep%20Q%20net%20for%20Hess.ipynb" target="_blank" class="btn-link btn-primary">View Code</a>
+    </div>
+  </div>
+
+</div>
+
+<p class="projects-section-label">Medical Image Analysis</p>
+
+<div class="projects-grid">
+
+  <!-- 5. U-Net -->
+  <div class="project-card">
+    <div class="card-header">
+      <div class="card-meta">
+        <span class="card-type type-medical">Segmentation</span>
+        <span class="card-date">2025</span>
+      </div>
+      <h3>Breast Ultrasound Tumour Segmentation via U-Net</h3>
+    </div>
+    <div class="card-body">
+      <p class="card-summary">Automated pixel-wise delineation of tumour regions in breast ultrasound scans using a U-Net architecture, with class-balanced augmentation across benign, malignant, and normal tissue categories.</p>
+      <div class="tags">
+        <span class="tag green">Python</span>
+        <span class="tag green">TensorFlow</span>
+        <span class="tag green">Keras</span>
+        <span class="tag green">OpenCV</span>
+      </div>
+      <button class="expand-btn" onclick="toggle(this)">Read more <i class="fas fa-chevron-down"></i></button>
+      <div class="card-details">
+        <div class="detail-block">
+          <div class="detail-row">
+            <span class="detail-label">Objective</span>
+            <span class="detail-value">Precisely delineate tumour boundaries in breast ultrasound images across benign, malignant, and normal classes, supporting downstream diagnostic workflows in medical image analysis.</span>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label">Method</span>
+            <span class="detail-value">U-Net with encoder–decoder architecture and skip connections trained on 128×128 images. Dataset balanced via per-class augmentation (flip, rotation, zoom, contrast). Binary cross-entropy loss with Dice metric monitoring. Evaluated at pixel level on a held-out 20% test set.</span>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label">Output</span>
+            <span class="detail-value">Pixel-wise binary segmentation masks evaluated on IoU (Jaccard), Dice coefficient, F1-score, Precision, and Recall — providing a comprehensive view of boundary quality beyond simple accuracy.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-footer">
+      <a href="https://www.kaggle.com/datasets/aryashah2k/breast-ultrasound-images-dataset" target="_blank" class="btn-link btn-secondary">Dataset</a>
+      <a href="https://colab.research.google.com/drive/1tzXLlW61kQ5RxodstI7-a4yrWiqAg5KL" target="_blank" class="btn-link btn-primary">View Code</a>
+    </div>
+  </div>
+
+  <!-- 6. ResNet Fetal -->
+  <div class="project-card">
+    <div class="card-header">
+      <div class="card-meta">
+        <span class="card-type type-medical">Classification</span>
+        <span class="card-date">2025</span>
+      </div>
+      <h3>Fetal Ultrasound Classification with ResNet Transfer Learning</h3>
+    </div>
+    <div class="card-body">
+      <p class="card-summary">Multi-class classification of fetal ultrasound images using a from-scratch CNN and a ResNet50 transfer learning model, comparing both approaches on a three-class dataset of normal, benign, and malignant cases.</p>
+      <div class="tags">
+        <span class="tag green">Python</span>
+        <span class="tag green">TensorFlow</span>
+        <span class="tag green">Keras</span>
+        <span class="tag green">ResNet50</span>
+      </div>
+      <button class="expand-btn" onclick="toggle(this)">Read more <i class="fas fa-chevron-down"></i></button>
+      <div class="card-details">
+        <div class="detail-block">
+          <div class="detail-row">
+            <span class="detail-label">Objective</span>
+            <span class="detail-value">Classify fetal ultrasound images into normal, benign, and malignant categories and assess whether ImageNet-pretrained ResNet50 features transfer effectively to this medical imaging domain.</span>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label">Method</span>
+            <span class="detail-value">Two models trained and compared: a custom CNN baseline and a ResNet50 transfer learning model with fine-tuned top layers. Both trained with data augmentation (flip, rotation, zoom, contrast), early stopping on validation loss, and learning rate reduction on plateau over 20 epochs at 150×150 resolution.</span>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label">Output</span>
+            <span class="detail-value">Test accuracy and loss curves compared between the custom CNN and ResNet50 transfer model, with classification performance evaluated on the held-out test set to quantify the benefit of pretrained representations for prenatal imaging tasks.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-footer">
+      <a href="https://www.kaggle.com/datasets/aryashah2k/breast-ultrasound-images-dataset" target="_blank" class="btn-link btn-secondary">Dataset</a>
+      <a href="https://colab.research.google.com/drive/1n8U7vhItOCHgIEOU8PTfWQ40H-m0XjFm" target="_blank" class="btn-link btn-primary">View Code</a>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  <p>Connect with me:</p>
+  <ul class="social-links">
+    <li>
+      <a href="https://github.com/Tito-Curtis" target="_blank">
+        <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/github.svg" alt="GitHub" width="28" height="28">
+      </a>
+    </li>
+    <li>
+      <a href="https://www.linkedin.com/in/curtis-baidoo/" target="_blank">
+        <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/linkedin.svg" alt="LinkedIn" width="28" height="28">
+      </a>
+    </li>
+  </ul>
+  <p>&copy; 2026 Curtis Ekow Baidoo. All rights reserved.</p>
+</footer>
+
+<script>
+  function toggle(btn) {
+    btn.classList.toggle('open');
+    const details = btn.nextElementSibling;
+    details.classList.toggle('open');
+    btn.childNodes[0].textContent = details.classList.contains('open') ? 'Show less ' : 'Read more ';
+  }
+</script>
+
 </body>
 </html>
-    
